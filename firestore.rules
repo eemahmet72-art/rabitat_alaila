@@ -1,0 +1,52 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    // Development rules while we are testing the application.
+    // Any signed-in user can use the app collections.
+    // Before publishing publicly, we will tighten these rules again.
+    match /members/{document=**} {
+      allow read, write: if signedIn();
+    }
+
+    match /posts/{document=**} {
+      allow read, write: if signedIn();
+    }
+
+    match /familyMembers/{document=**} {
+      allow read, write: if signedIn();
+    }
+
+    match /chatMessages/{document=**} {
+      allow read, write: if signedIn();
+    }
+
+    match /privateChats/{document=**} {
+      allow read, write: if signedIn();
+    }
+
+    match /graduates/{document=**} {
+      allow read, write: if signedIn();
+    }
+
+    match /announcements/{document=**} {
+      allow read, write: if signedIn();
+    }
+
+    match /events/{document=**} {
+      allow read, write: if signedIn();
+    }
+
+    match /jobs/{document=**} {
+      allow read, write: if signedIn();
+    }
+
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

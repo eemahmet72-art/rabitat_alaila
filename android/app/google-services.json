@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "883546360067",
+    "project_id": "rabitat-alaila",
+    "storage_bucket": "rabitat-alaila.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:883546360067:android:4130927403b67f6bb3c136",
+        "android_client_info": {
+          "package_name": "com.example.rabitat_alaila"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC7ZO8QbiKDMPzVEarn5ZT_k9xZN2SVhkw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

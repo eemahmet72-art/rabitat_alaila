@@ -1,0 +1,25 @@
+name: rabitat_alaila
+description: Arabic family association Flutter app prototype.
+publish_to: "none"
+version: 0.1.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  cloud_firestore: ^6.0.3
+  firebase_auth: ^6.1.1
+  firebase_core: ^4.2.0
+  firebase_storage: ^13.0.3
+  flutter:
+    sdk: flutter
+  image_picker: ^1.2.1
+  url_launcher: ^6.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
